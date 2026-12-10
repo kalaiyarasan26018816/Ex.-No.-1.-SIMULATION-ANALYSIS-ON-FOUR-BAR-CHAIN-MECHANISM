@@ -30,8 +30,6 @@
 ## Output:
 <img width="966" height="637" alt="image" src="https://github.com/user-attachments/assets/c3c72542-e995-458a-8138-f83c0c2ed5e9" />
 
- ###RESULT:
- Thus the displacement,acceleration & velocity a analysis for the given four bar chain mechanism is simulated.
 
 ### Name:M.Kalaiyarasan
 ### Register Number: 21226040233
